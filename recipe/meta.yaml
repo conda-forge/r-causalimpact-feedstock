@@ -3,7 +3,7 @@
 
 package:
   name: r-causalimpact
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c1994a4d98cdee2ce4fec2a6d1aecd12832671e24d96dded5da6d6b3a0098169
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
